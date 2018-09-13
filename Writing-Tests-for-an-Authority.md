@@ -4,9 +4,9 @@ The purpose of testing is to determine the health of the system and its ability 
 
 ## Kinds of Tests
 
-* Connection Test - Can I get data from the system now?
-* Accuracy Test - Do I get the expected data?
-* Performance Test - How long does it take to get data?
+* [Connection Test](#connection-test) - Can I get data from the system now?
+* [Accuracy Test](#accuracy-test) - Do I get the expected data?
+* [Performance Test](#performance-test) - How long does it take to get data?
 
 ## Connection Test
 
