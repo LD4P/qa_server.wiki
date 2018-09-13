@@ -2,7 +2,14 @@
 
 The purpose of testing is to determine the health of the system and its ability to return accurate results within a reasonable amount of time.
 
-## Kinds of Tests
+### Services Being Tested
+
+There are two services provided by QaServer.
+
+* Search Query - A query string is passed to the search facility of the authority and a set of potential matching terms are returned.
+* Term Fetch - The URI or ID of a specific term is passed to the authority and all available data for the term is returned.
+
+### Kinds of Tests
 
 * [Connection Test](#connection-test) - Can I get data from the system now?
 * [Accuracy Test](#accuracy-test) - Do I get the expected data?
@@ -11,6 +18,9 @@ The purpose of testing is to determine the health of the system and its ability 
 ## Connection Test
 
 **Purpose:** Determine if QA can retrieve data at this moment in time from an authority.
+
+**Services Tests:** 
+
 
 
 
