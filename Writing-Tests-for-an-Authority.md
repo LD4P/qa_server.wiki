@@ -6,8 +6,8 @@ The purpose of testing is to determine the health of the system and its ability 
 
 There are two services provided by QaServer.
 
-* Search Query - A query string is passed to the search facility of the authority and a set of potential matching terms are returned.
-* Term Fetch - The URI or ID of a specific term is passed to the authority and all available data for the term is returned.
+* ![Search Query](images/SearchQueryService.png) - A query string is passed to the search facility of the authority and a set of potential matching terms are returned.
+* ![Term Fetch](images/TermFetchService.png) - The URI or ID of a specific term is passed to the authority and all available data for the term is returned.
 
 ### Kinds of Tests
 
