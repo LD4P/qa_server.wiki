@@ -19,7 +19,7 @@ There are two services provided by QaServer.
 
 **Purpose:** Determine if QA can retrieve data at this moment in time from an authority.
 
-**Services Tests:** 
+**Used to Test Services:** 
 
 
 
