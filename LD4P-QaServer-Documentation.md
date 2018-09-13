@@ -1,2 +1,2 @@
 ## Resources
-* [Writing Tests for an Authority](writing_tests_for_an_authority)
+* [Writing Tests for an Authority](Writing-Tests-for-an-Authority)
