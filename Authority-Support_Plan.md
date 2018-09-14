@@ -12,11 +12,11 @@ Authorities/Data Sources are expected to be used in Sinopia in two ways.
 
 This document provides a list of authorities that have been identified as useful for the LD4P grant.  The document lists authorities in three sections.
 
-* Active Authorities - list of authorities required by LD4P grant that have working connections
-* Under Development Authorities - list of authorities that are not yet connected but are planned to be added for use in the LD4P grant
-* Under Consideration Authorities - list of authorities that are under consideration for support
-* Proposed Authorities - list of authorities that have been requested for use in the LD4P grant
-* Other Authorities - list of authorities that are in use or of interest for this grant that will not be directly supported by the QaServer architecture
+* [Active Authorities](#active-authorities) - list of authorities required by LD4P grant that have working connections
+* [Under Development Authorities](#under-development-authorities) - list of authorities that are not yet connected but are planned to be added for use in the LD4P grant
+* [Under Consideration Authorities](#under-consideration-authorities) - list of authorities that are under consideration for support
+* [Proposed Authorities](#proposed-authorities) - list of authorities that have been requested for use in the LD4P grant
+* [Other Authorities](#other-authorities) - list of authorities that are in use or of interest for this grant that will not be directly supported by the QaServer architecture
 
 
 ## Authorities
