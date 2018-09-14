@@ -18,8 +18,6 @@ This document provides a list of authorities that have been identified as useful
 * Proposed Authorities - list of authorities that have been requested for use in the LD4P grant
 * Other Authorities - list of authorities that are in use or of interest for this grant that will not be directly supported by the QaServer architecture
 
-If you don't see an authority listed that you need, you can propose a new authority be supported by [creating a new Issue](https://github.com/LD4P/qa_server/issues/new/choose) for LD4P/qa_server.  (Choose Get started beside 'Request a New Dataset for QA:')
-
 
 ## Authorities
 
@@ -70,6 +68,7 @@ The following list includes authorities that have be requested, but no action ha
 | Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
 | ----- | --------- | ------------------ | ------------- | -------- |
 
+None at this time.  You can propose an authority by [creating a new Issue](https://github.com/LD4P/qa_server/issues/new/choose) for LD4P/qa_server.  (Choose `Get started` beside 'Request a New Dataset for QA:')
 
 
 
