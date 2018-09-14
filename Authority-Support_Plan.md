@@ -41,9 +41,6 @@ The following is a list of authorities required by LD4P that are currently funct
 There are additional active authorities supported by QaServer.  They are not listed here because they have not been identified as required for the LD4P grant.  You can get the full list of authorities, supported sub-authorities, and the URL for accessing them at (https://lookup.ld4l.org/authority_list).  You can also [check the status](https://lookup.ld4l.org/check_status) of a specific authority to determine if your inability to get data is because your query doesn't have any results or the authority is down.
 
 
-| [DBpedia](https://wiki.dbpedia.org/)  | dbpedia_ld4l_cache  | ![Entity Selection](images/EntitySelection.png) | |
-| [Getty TGN](https://www.getty.edu/research/tools/vocabularies/tgn/) | getty_tgn_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Thesaurus of Geographic Names |
-
 ### Under Development Authorities
 
 The following is a list of authorities that we intend to support, but are not yet active.
@@ -82,38 +79,38 @@ The following authorities are expected to be used by Sinopia but have are access
 
 | Authority | Comments |
 | --------- | -------- |
-| [RDA Registry](http://www.rdaregistry.info/ | |
-| [MARC relator terms](http://id.loc.gov/vocabulary/relators | |
-| [carrier](http://id.loc.gov/vocabulary/carriers | |
-| [class schedule used](http://id.loc.gov/vocabulary/classSchemes | |
-| [color](http://id.loc.gov/vocabulary/mcolor | |
-| [content type](http://id.loc.gov/vocabulary/contentTypes | |
-| [description authentication](http://id.loc.gov/vocabulary/marcauthen | |
-| [description conventions](http://id.loc.gov/vocabulary/descriptionConventions | |
-| [encoding level](http://mlvlp04.loc.gov:8080/vocabulary/menclvl | |
-| [illustrative content](http://id.loc.gov/vocabulary/millus | |
-| [intended audience](http://id.loc.gov/vocabulary/maudience | |
-| [language](http://id.loc.gov/vocabulary/languages | |
-| [media type](http://id.loc.gov/vocabulary/mediaTypes | |
-| [mode of issuance](http://id.loc.gov/vocabulary/issuance | |
-| [applied material](http://id.loc.gov/vocabulary/mmaterial | |
-| [aspect ratio](http://id.loc.gov/vocabulary/maspect | |
-| [base material](http://id.loc.gov/vocabulary/mmaterial | |
-| [broadcast standard](http://id.loc.gov/vocabulary/mbroadstd | |
-| [file type](http://id.loc.gov/vocabulary/mfiletype | |
-| [form of musical notation](http://id.loc.gov/vocabulary/mmusnotation | |
-| [format of notated music](http://id.loc.gov/vocabulary/mmusicformat | |
-| [frequency](http://id.loc.gov/vocabulary/frequencies | |
-| [genre/form scheme](http://id.loc.gov/vocabulary/genreFormSchemes | |
-| [groove characteristics](http://id.loc.gov/vocabulary/mgroove | |
-| [layout](http://id.loc.gov/vocabulary/mlayout | |
-| [playback channels](http://id.loc.gov/vocabulary/mplayback | |
-| [polarity](http://id.loc.gov/vocabulary/mpolarity | |
-| [production method](http://id.loc.gov/vocabulary/mproduction | |
-| [recording medium](http://id.loc.gov/vocabulary/mrecmedium | |
-| [regional encoding](http://id.loc.gov/vocabulary/mregencoding | |
-| [sound content](http://id.loc.gov/vocabulary/msoundcontent | |
-| [special playback characteristics](http://id.loc.gov/vocabulary/mplayback | |
-| [type of recording](http://id.loc.gov/vocabulary/mrectype | |
+| [RDA Registry](http://www.rdaregistry.info/) | |
+| [MARC relator terms](http://id.loc.gov/vocabulary/relators) | |
+| [carrier](http://id.loc.gov/vocabulary/carriers) | |
+| [class schedule used](http://id.loc.gov/vocabulary/classSchemes) | |
+| [color](http://id.loc.gov/vocabulary/mcolor) | |
+| [content type](http://id.loc.gov/vocabulary/contentTypes) | |
+| [description authentication](http://id.loc.gov/vocabulary/marcauthen) | |
+| [description conventions](http://id.loc.gov/vocabulary/descriptionConventions) | |
+| [encoding level](http://mlvlp04.loc.gov:8080/vocabulary/menclvl) | |
+| [illustrative content](http://id.loc.gov/vocabulary/millus) | |
+| [intended audience](http://id.loc.gov/vocabulary/maudience) | |
+| [language](http://id.loc.gov/vocabulary/languages) | |
+| [media type](http://id.loc.gov/vocabulary/mediaTypes) | |
+| [mode of issuance](http://id.loc.gov/vocabulary/issuance) | |
+| [applied material](http://id.loc.gov/vocabulary/mmaterial) | |
+| [aspect ratio](http://id.loc.gov/vocabulary/maspect) | |
+| [base material](http://id.loc.gov/vocabulary/mmaterial) | |
+| [broadcast standard](http://id.loc.gov/vocabulary/mbroadstd) | |
+| [file type](http://id.loc.gov/vocabulary/mfiletype) | |
+| [form of musical notation](http://id.loc.gov/vocabulary/mmusnotation) | |
+| [format of notated music](http://id.loc.gov/vocabulary/mmusicformat) | |
+| [frequency](http://id.loc.gov/vocabulary/frequencies) | |
+| [genre/form scheme](http://id.loc.gov/vocabulary/genreFormSchemes) | |
+| [groove characteristics](http://id.loc.gov/vocabulary/mgroove) | |
+| [layout](http://id.loc.gov/vocabulary/mlayout) | |
+| [playback channels](http://id.loc.gov/vocabulary/mplayback) | |
+| [polarity](http://id.loc.gov/vocabulary/mpolarity) | |
+| [production method](http://id.loc.gov/vocabulary/mproduction) | |
+| [recording medium](http://id.loc.gov/vocabulary/mrecmedium) | |
+| [regional encoding](http://id.loc.gov/vocabulary/mregencoding) | |
+| [sound content](http://id.loc.gov/vocabulary/msoundcontent) | |
+| [special playback characteristics](http://id.loc.gov/vocabulary/mplayback) | |
+| [type of recording](http://id.loc.gov/vocabulary/mrectype) | |
 
 Most, if not all, of these are already supported in BFE using LOC suggest api.
