@@ -1,10 +1,10 @@
-# LD4P QaServer Documentation
+## LD4P QaServer Documentation
 
-## Planning
+### Planning
 
 * [Authority Support Plan](Authority-Support_Plan)
 
 
-## Resources
+### Resources
 
 * [Writing Tests for an Authority](Writing-Tests-for-an-Authority)
