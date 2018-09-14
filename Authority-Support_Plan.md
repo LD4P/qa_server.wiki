@@ -45,9 +45,9 @@ The following is a list of authorities that we intend to support, but are not ye
 
 | Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
 | ----- | --------- | ------------------ | ------------- | -------- |
-| | [LCMPT](http://id.loc.gov/authorities/names.html/) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
-| | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | name identifiers |
-| | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | |
+| [13](https://github.com/LD4P/qa_server/issues/13) | [LCMPT](http://id.loc.gov/authorities/names.html/) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
+| [14](https://github.com/LD4P/qa_server/issues/14) | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | name identifiers |
+| [15](https://github.com/LD4P/qa_server/issues/15) | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | |
 
 
 ### Under Consideration Authorities
@@ -56,9 +56,9 @@ The following list of authorities are under consideration for using through the 
 
 | Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
 | ----- | --------- | ------------------ | ------------- | -------- |
-| | [Share-VDE](http://www.share-vde.org/)  | share_vde_ld4l_cache  | ![Copy To Record](images/CopyToRecord.png) | |
-| | Sinopia Data | TBD  | ![Copy To Record](images/CopyToRecord.png) | Should Sinopia Data be cached with search through QA that allows a new record to be based on an existing Sinopia record? |
-| | [Discogs](https://www.discogs.com/)  | TBD  | ![Copy To Record](images/CopyToRecord.png) | Under exploration by Cornell. |
+| [16](https://github.com/LD4P/qa_server/issues/16) | [Share-VDE](http://www.share-vde.org/)  | share_vde_ld4l_cache  | ![Copy To Record](images/CopyToRecord.png) | |
+| [18](https://github.com/LD4P/qa_server/issues/18) | Sinopia Data | TBD  | ![Copy To Record](images/CopyToRecord.png) | Should Sinopia Data be cached with search through QA that allows a new record to be based on an existing Sinopia record? |
+| [17](https://github.com/LD4P/qa_server/issues/17) | [Discogs](https://www.discogs.com/)  | TBD  | ![Copy To Record](images/CopyToRecord.png) | Under exploration by Cornell. |
 
 
 ### Proposed Authorities
