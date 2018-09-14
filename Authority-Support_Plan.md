@@ -1,11 +1,11 @@
 ## Overview
 
-### Usage of qa_server in Sinopia
+### Usage of QaServer in Sinopia
 
 Authorities/Data Sources are expected to be used in Sinopia in two ways.
 
 * ![Entity Selection](images/EntitySelection.png) - The authority is used to create an autocomplete field or a lookup modal to facilitate catalogers selecting an entity to populate the value(s) of a field.  (e.g. genre being selected from LoC Genre/Form)
-* ![Copy To Record](images/CopyToRecord.pnd) - Values related to a single entity/work are copied used to stub many fields in a record being created.  (e.g. Shared-VDE values populate most of a new work's fields)
+* ![Copy To Record](images/CopyToRecord.png) - Values related to a single entity/work are copied used to stub many fields in a record being created.  (e.g. Shared-VDE values populate most of a new work's fields)
 
 
 ### Authorities
@@ -13,8 +13,10 @@ Authorities/Data Sources are expected to be used in Sinopia in two ways.
 This document provides a list of authorities that have been identified as useful for the LD4P grant.  The document lists authorities in three sections.
 
 * Active Authorities - list of authorities required by LD4P grant that have working connections
+* Under Development Authorities - list of authorities that are not yet connected but are planned to be added for use in the LD4P grant
+* Under Consideration Authorities - list of authorities that are under consideration for support
 * Proposed Authorities - list of authorities that have been requested for use in the LD4P grant
-* Other Authorities - list of authorities that are in use or of interest for this grant that will not be directly supported by the qa_server
+* Other Authorities - list of authorities that are in use or of interest for this grant that will not be directly supported by the QaServer architecture
 
 If you don't see an authority listed that you need, you can propose a new authority be supported by [creating a new Issue](https://github.com/LD4P/qa_server/issues/new/choose) for LD4P/qa_server.  (Choose Get started beside 'Request a New Dataset for QA:')
 
@@ -23,16 +25,95 @@ If you don't see an authority listed that you need, you can propose a new author
 
 ### Active Authorities
 
-The following list of authorities are currently functional.  You can get the full list of authorities, supported sub-authorities, and the URL for accessing them at (https://lookup.ld4l.org/authority_list).  You can also [check the status](https://lookup.ld4l.org/check_status) of a specific authority to determine if your inability to get data is because your query doesn't have any results or the authority is down.
+The following is a list of authorities required by LD4P that are currently functional and ready for use today.  
 
 | Authority | Configuration Name | Primary Usage | Comments |
 | --------- | ------------------ | ------------- | -------- |
-| dbPedia   | dbpedia_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | |
+| [GeoNames](https://www.geonames.org/) | geonames_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | |
+| [Getty AAT](https://www.getty.edu/research/tools/vocabularies/aat/) | getty_aat_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Art & Architecture Thesaurus |
+| [Getty ULAN](https://www.getty.edu/research/tools/vocabularies/ulan/) | getty_ulan_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Union List of Artist Names |
+| [LCGFT](http://id.loc.gov/authorities/genreForms.html/) | locgenres_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Genre/Form |
+| [LCNAF](http://id.loc.gov/authorities/names.html/) | locnames_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Names Authority File |
+| [LCSH](http://id.loc.gov/authorities/subjects.html/) | locsubjects_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Subject Headings |
+| [MeSH](https://meshb.nlm.nih.gov) | mesh_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Medical Subject Headings |
+| [OCLC FAST](https://www.oclc.org/research/themes/data-science/fast.html) | oclcfast_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | |
+
+There are additional active authorities supported by QaServer.  They are not listed here because they have not been identified as required for the LD4P grant.  You can get the full list of authorities, supported sub-authorities, and the URL for accessing them at (https://lookup.ld4l.org/authority_list).  You can also [check the status](https://lookup.ld4l.org/check_status) of a specific authority to determine if your inability to get data is because your query doesn't have any results or the authority is down.
+
+
+| [DBpedia](https://wiki.dbpedia.org/)  | dbpedia_ld4l_cache  | ![Entity Selection](images/EntitySelection.png) | |
+| [Getty TGN](https://www.getty.edu/research/tools/vocabularies/tgn/) | getty_tgn_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Thesaurus of Geographic Names |
+
+### Under Development Authorities
+
+The following is a list of authorities that we intend to support, but are not yet active.
+
+| Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
+| ----- | --------- | ------------------ | ------------- | -------- |
+| | [LCMPT](http://id.loc.gov/authorities/names.html/) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
+| | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | name identifiers |
+| | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | |
+
+
+### Under Consideration Authorities
+
+The following list of authorities are under consideration for using through the QaServer architecture.  Contact the Sinopia team for status on these authorities.
+
+| Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
+| ----- | --------- | ------------------ | ------------- | -------- |
+| | [Share-VDE](http://www.share-vde.org/)  | share_vde_ld4l_cache  | ![Copy To Record](images/CopyToRecord.png) | |
+| | Sinopia Data | TBD  | ![Copy To Record](images/CopyToRecord.png) | Should Sinopia Data be cached with search through QA that allows a new record to be based on an existing Sinopia record? |
+| | [Discogs](https://www.discogs.com/)  | TBD  | ![Copy To Record](images/CopyToRecord.png) | Under exploration by Cornell. |
+
 
 ### Proposed Authorities
+
+The following list includes authorities that have be requested, but no action has been taken yet.
+
+| Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
+| ----- | --------- | ------------------ | ------------- | -------- |
+
+
 
 
 ### Other Authorities
 
+The following authorities are expected to be used by Sinopia but have are accessed by a means other than the QaServer architecture.  There are *NO* plans at this time to convert any of these authorities into a format accessible by QaServer.
 
+| Authority | Comments |
+| --------- | -------- |
+| [RDA Registry](http://www.rdaregistry.info/ | |
+| [MARC relator terms](http://id.loc.gov/vocabulary/relators | |
+| [carrier](http://id.loc.gov/vocabulary/carriers | |
+| [class schedule used](http://id.loc.gov/vocabulary/classSchemes | |
+| [color](http://id.loc.gov/vocabulary/mcolor | |
+| [content type](http://id.loc.gov/vocabulary/contentTypes | |
+| [description authentication](http://id.loc.gov/vocabulary/marcauthen | |
+| [description conventions](http://id.loc.gov/vocabulary/descriptionConventions | |
+| [encoding level](http://mlvlp04.loc.gov:8080/vocabulary/menclvl | |
+| [illustrative content](http://id.loc.gov/vocabulary/millus | |
+| [intended audience](http://id.loc.gov/vocabulary/maudience | |
+| [language](http://id.loc.gov/vocabulary/languages | |
+| [media type](http://id.loc.gov/vocabulary/mediaTypes | |
+| [mode of issuance](http://id.loc.gov/vocabulary/issuance | |
+| [applied material](http://id.loc.gov/vocabulary/mmaterial | |
+| [aspect ratio](http://id.loc.gov/vocabulary/maspect | |
+| [base material](http://id.loc.gov/vocabulary/mmaterial | |
+| [broadcast standard](http://id.loc.gov/vocabulary/mbroadstd | |
+| [file type](http://id.loc.gov/vocabulary/mfiletype | |
+| [form of musical notation](http://id.loc.gov/vocabulary/mmusnotation | |
+| [format of notated music](http://id.loc.gov/vocabulary/mmusicformat | |
+| [frequency](http://id.loc.gov/vocabulary/frequencies | |
+| [genre/form scheme](http://id.loc.gov/vocabulary/genreFormSchemes | |
+| [groove characteristics](http://id.loc.gov/vocabulary/mgroove | |
+| [layout](http://id.loc.gov/vocabulary/mlayout | |
+| [playback channels](http://id.loc.gov/vocabulary/mplayback | |
+| [polarity](http://id.loc.gov/vocabulary/mpolarity | |
+| [production method](http://id.loc.gov/vocabulary/mproduction | |
+| [recording medium](http://id.loc.gov/vocabulary/mrecmedium | |
+| [regional encoding](http://id.loc.gov/vocabulary/mregencoding | |
+| [sound content](http://id.loc.gov/vocabulary/msoundcontent | |
+| [special playback characteristics](http://id.loc.gov/vocabulary/mplayback | |
+| [type of recording](http://id.loc.gov/vocabulary/mrectype | |
 
+Most, if not all, of these are already supported in BFE using LOC suggest api.
