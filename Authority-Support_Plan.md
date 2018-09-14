@@ -68,7 +68,9 @@ The following list includes authorities that have be requested, but no action ha
 | Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
 | ----- | --------- | ------------------ | ------------- | -------- |
 
-None at this time.  You can propose an authority by [creating a new Issue](https://github.com/LD4P/qa_server/issues/new/choose) for LD4P/qa_server.  (Choose `Get started` beside 'Request a New Dataset for QA:')
+None at this time.  
+
+You can propose an authority by [creating a new Issue](https://github.com/LD4P/qa_server/issues/new/choose) for LD4P/qa_server.  (Choose `Get started` beside 'Request a New Dataset for QA:')
 
 
 
