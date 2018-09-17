@@ -2,7 +2,7 @@
 
 The purpose of testing is to determine the health of the system and its ability to return accurate results within a reasonable amount of time.
 
-You are probably best just following the pattern of writing a test as described in this file.  The one thing to keep in mind is that indentation matters, so be sure your tests indent the same amount as the tests already in the file.  If you want to understand YAML, the following resources may be helpful (listed from most likely to be helpful to more complex).
+Feel free to just follow the pattern of writing a test as described in this file.  Note that indentation matters, so be sure your tests indent the same amount as the tests already in the file.  If you want to dig in and understand YAML, the following resources may be helpful (listed from most likely to be helpful to more complex).
 
 * [YAML Syntax](https://learn.getgrav.org/advanced/yaml)
 * [Dave's YAML Primer](https://github.com/darvid/trine/wiki/YAML-Primer)
