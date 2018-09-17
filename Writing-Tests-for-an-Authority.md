@@ -83,7 +83,7 @@ Fetch the term with specified ID
 | Required | query | string | animation | |
 | Optional | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
 | Required | position | integer | 10 | The subject_uri must be in the results by position for this test to pass. |
-| Required | subject_uri | "http://id.loc.gov/authorities/genreForms/gf2011026703" | The URI that is expected to be in the results. |
+| Required | subject_uri | string | "http://id.loc.gov/authorities/genreForms/gf2011026703" | The URI that is expected to be in the results. |
 | Typical  | replacements | _no value_ | | Replacements are identified on following lines by indenting two spaces each replacement line.
 | Typical  | maximumRecords | string | '20' | This is typically specified because the default is '4'.  For accuracy tests, the value is usually set to '20' to test whether the expected value appears in the first 20 results. | 
 
