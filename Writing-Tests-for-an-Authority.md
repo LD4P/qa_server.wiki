@@ -4,9 +4,9 @@ The purpose of testing is to determine the health of the system and its ability 
 
 Feel free to just follow the pattern of writing a test as described in this file.  Note that indentation matters, so be sure your tests indent the same amount as the tests already in the file.  If you want to dig in and understand YAML, the following resources may be helpful (listed from most likely to be helpful to more complex).
 
+* [YAML Tutorial](https://rhnh.net/2011/01/31/yaml-tutorial/)
 * [YAML Syntax](https://learn.getgrav.org/advanced/yaml)
 * [Dave's YAML Primer](https://github.com/darvid/trine/wiki/YAML-Primer)
-* [YAML Tutorial](https://rhnh.net/2011/01/31/yaml-tutorial/)
 * [YAML Specification](http://yaml.org/spec/1.2/spec.html)
 
 
