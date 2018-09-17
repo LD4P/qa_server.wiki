@@ -105,5 +105,5 @@ Run a query for 'Casebooks'.  If sub-authorities are supported by the authority,
 
 **Used to Test Services:** ![Search Query](images/SearchQueryService.png) ![Term Fetch](images/TermFetchService.png)
 
-These tests have not been implemented yet.  Documentation of YML fields TBD.
+***The infrastructure for performance tests has not been implemented yet.  Documentation of YML fields TBD.***
 
