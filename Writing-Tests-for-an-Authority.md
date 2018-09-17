@@ -31,10 +31,12 @@ There are two services provided by QaServer.
 
 ### Search Connection Test
 
-| Required/ Optional | Field | Value Type | Example Value | Comments |
-| ----------------- | ----- | ---------- | ------------- | -------- |
-| Required | query | string | animation | |
-| Optional | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
+\* Required
+|    | Field | Value Type | Example Value | Comments |
+| -- | ----- | ---------- | ------------- | -------- |
+| * | query | string | animation | |
+|   | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
+
 
 **Example Tests:**
 
@@ -53,9 +55,11 @@ Run a query for 'animation' searching only the 'intangible' sub-authority.
 
 ### Term Connection Test
 
-| Required/ Optional | Field | Value Type | Example Value | Comments |
-| ----------------- | ----- | ---------- | ------------- | -------- |
-| Required | identifier | string | "http://id.loc.gov/authorities/genreForms/gf2011026141" | URI or ID |
+\* Required
+|    | Field | Value Type | Example Value | Comments |
+| -- | ----- | ---------- | ------------- | -------- |
+| * | identifier | string | "http://id.loc.gov/authorities/genreForms/gf2011026141" | URI or ID |
+
 
 **Example Tests:**
 
@@ -78,14 +82,16 @@ Fetch the term with specified ID
 
 **Used to Test Services:** ![Search Query](images/SearchQueryService.png)
 
-| Required/ Optional | Field | Value Type | Example Value | Comments |
-| ----------------- | ----- | ---------- | ------------- | -------- |
-| Required | query | string | animation | |
-| Optional | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
-| Required | position | integer | 10 | The subject_uri must be in the results by position for this test to pass. |
-| Required | subject_uri | string | "http://id.loc.gov/authorities/genreForms/gf2011026703" | The URI that is expected to be in the results. |
-| Typical  | replacements | _no value_ | | Replacements are identified on following lines by indenting two spaces each replacement line.
-| Typical  | maximumRecords | string | '20' | This is typically specified because the default is '4'.  For accuracy tests, the value is usually set to '20' to test whether the expected value appears in the first 20 results. | 
+\* Required
+|    | Field | Value Type | Example Value | Comments |
+| -- | ----- | ---------- | ------------- | -------- |
+| * | query | string | animation | |
+|   | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
+| * | position | integer | 10 | The subject_uri must be in the results by position for this test to pass. |
+| * | subject_uri | string | "http://id.loc.gov/authorities/genreForms/gf2011026703" | The URI that is expected to be in the results. |
+|   | replacements | _no value_ | | Replacements are identified on following lines by indenting two spaces each replacement line.
+|   | maximumRecords | string | '20' | This is typically specified because the default is '4'.  For accuracy tests, the value is usually set to '20' to test whether the expected value appears in the first 20 results. | 
+
 
 **Example Tests:**
 
