@@ -30,9 +30,9 @@ The following is a list of authorities required by LD4P that are currently funct
 | [GeoNames](https://www.geonames.org/) | geonames_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | |
 | [Getty AAT](https://www.getty.edu/research/tools/vocabularies/aat/) | getty_aat_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Art & Architecture Thesaurus |
 | [Getty ULAN](https://www.getty.edu/research/tools/vocabularies/ulan/) | getty_ulan_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Union List of Artist Names |
-| [LCGFT](http://id.loc.gov/authorities/genreForms.html/) | locgenres_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Genre/Form |
-| [LCNAF](http://id.loc.gov/authorities/names.html/) | locnames_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Names Authority File |
-| [LCSH](http://id.loc.gov/authorities/subjects.html/) | locsubjects_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Subject Headings |
+| [LCGFT](http://id.loc.gov/authorities/genreForms.html) | locgenres_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Genre/Form |
+| [LCNAF](http://id.loc.gov/authorities/names.html) | locnames_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Names Authority File |
+| [LCSH](http://id.loc.gov/authorities/subjects.html) | locsubjects_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Subject Headings |
 | [MeSH](https://meshb.nlm.nih.gov) | mesh_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Medical Subject Headings |
 | [OCLC FAST](https://www.oclc.org/research/themes/data-science/fast.html) | oclcfast_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | |
 
@@ -45,7 +45,7 @@ The following is a list of authorities that we intend to support, but are not ye
 
 | Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
 | ----- | --------- | ------------------ | ------------- | -------- |
-| [13](https://github.com/LD4P/qa_server/issues/13) | [LCMPT](http://id.loc.gov/authorities/names.html/) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
+| [13](https://github.com/LD4P/qa_server/issues/13) | [LCMPT](http://id.loc.gov/authorities/names.html) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
 | [14](https://github.com/LD4P/qa_server/issues/14) | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | name identifiers |
 | [15](https://github.com/LD4P/qa_server/issues/15) | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | |
 
