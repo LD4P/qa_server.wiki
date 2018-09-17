@@ -31,7 +31,7 @@ There are two services provided by QaServer.
 
 ### Search Connection Test
 
-| Required/Optional | Field | Value Type | Example Value | Comments |
+| Required/ Optional | Field | Value Type | Example Value | Comments |
 | ----------------- | ----- | ---------- | ------------- | -------- |
 | Required | query | string | animation | |
 | Optional | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
@@ -53,7 +53,7 @@ Run a query for 'animation' searching only the 'intangible' sub-authority.
 
 ### Term Connection Test
 
-| Required/Optional | Field | Value Type | Example Value | Comments |
+| Required/ Optional | Field | Value Type | Example Value | Comments |
 | ----------------- | ----- | ---------- | ------------- | -------- |
 | Required | identifier | string | "http://id.loc.gov/authorities/genreForms/gf2011026141" | URI or ID |
 
@@ -78,7 +78,7 @@ Fetch the term with specified ID
 
 **Used to Test Services:** ![Search Query](images/SearchQueryService.png)
 
-| Required/Optional | Field | Value Type | Example Value | Comments |
+| Required/ Optional | Field | Value Type | Example Value | Comments |
 | ----------------- | ----- | ---------- | ------------- | -------- |
 | Required | query | string | animation | |
 | Optional | subauth | string | organization | The supported subauths are defined in the configuration file for the authority. |
