@@ -32,6 +32,7 @@ There are two services provided by QaServer.
 ### Search Connection Test
 
 \* Required
+
 |    | Field | Value Type | Example Value | Comments |
 | -- | ----- | ---------- | ------------- | -------- |
 | * | query | string | animation | |
@@ -56,6 +57,7 @@ Run a query for 'animation' searching only the 'intangible' sub-authority.
 ### Term Connection Test
 
 \* Required
+
 |    | Field | Value Type | Example Value | Comments |
 | -- | ----- | ---------- | ------------- | -------- |
 | * | identifier | string | "http://id.loc.gov/authorities/genreForms/gf2011026141" | URI or ID |
@@ -83,6 +85,7 @@ Fetch the term with specified ID
 **Used to Test Services:** ![Search Query](images/SearchQueryService.png)
 
 \* Required
+
 |    | Field | Value Type | Example Value | Comments |
 | -- | ----- | ---------- | ------------- | -------- |
 | * | query | string | animation | |
