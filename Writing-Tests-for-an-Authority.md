@@ -41,6 +41,7 @@ Deciding the service value to use...
 | * | authority | _no value_ | | The following will define characteristics that apply to all scenarios. |
 | * | service | string | ld4l_cache | Which service is providing the data. |
 
+NOTE: `service:` must be indented 2 spaces on the line after `authority:` which has no indentation. 
 
 **Example:**
 
