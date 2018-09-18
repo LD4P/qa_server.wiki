@@ -36,6 +36,8 @@ Deciding the service value to use...
 
 ### Initial Content:
 
+\* Required
+
 |    | Field | Value Type | Example Value | Comments |
 | -- | ----- | ---------- | ------------- | -------- |
 | * | authority | _no value_ | | The following will define characteristics that apply to all scenarios. |
