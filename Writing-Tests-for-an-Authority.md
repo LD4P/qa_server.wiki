@@ -23,6 +23,34 @@ There are two services provided by QaServer.
 * [Accuracy Test](#accuracy-test) - Do I get the expected data?
 * [Performance Test](#performance-test) - How long does it take to get data?
 
+## Creating the Skeleton Test File
+
+**File name:** authority + service + 'validation.yml'  (e.g. geonames_ld4l_cache_validation.yml)
+
+Deciding the service value to use...
+
+* _ld4l_cache_ - For most authorities, the data will be cached in services.ld4l.org system.  Use this as the service to identify that the data is coming from services.ld4l.org cache.
+* _direct_ - If data will be accessed directly from the authority using the authority provided API, then use this as the service to identify that the data is coming directly from the external authority.
+
+### Skeleton Content:
+
+|    | Field | Value Type | Example Value | Comments |
+| -- | ----- | ---------- | ------------- | -------- |
+| * | authority | _no value_ | | The following will define characteristics that apply to all scenarios. |
+| * | service | string | ld4l_cache | Which service is providing the data. |
+
+
+**Example:**
+
+All files should initially be created with the following as the starting point for the file.  The only thing that might change is the name of the service.  Typically, this will be `ld4l_cache` or `direct`.  And most commonly, it will be `ld4l_cache`.
+
+```
+---
+authority:
+  service: ld4l_cache
+```
+
+
 ## Connection Test
 
 **Purpose:** Determine if QA can retrieve data at this moment in time from an authority.
