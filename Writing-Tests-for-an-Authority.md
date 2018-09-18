@@ -52,7 +52,7 @@ authority:
   service: ld4l_cache
 ```
 
-To see the `authority:` section in context, explore any of the scenario files in the [scenarios directory](https://github.com/LD4P/qa_server/tree/master/lib/generators/qa_server/templates/config/authorities/linked_data/scenarios).
+To see the `authority:` section in context, explore any of the validation files in the [scenarios directory](https://github.com/LD4P/qa_server/tree/master/lib/generators/qa_server/templates/config/authorities/linked_data/scenarios).
 
 
 ## Connection Test
