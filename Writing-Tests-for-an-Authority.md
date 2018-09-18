@@ -23,16 +23,18 @@ There are two services provided by QaServer.
 * [Accuracy Test](#accuracy-test) - Do I get the expected data?
 * [Performance Test](#performance-test) - How long does it take to get data?
 
-## Creating the Skeleton Test File
+## Creating the Test File
 
-**File name:** authority + service + 'validation.yml'  (e.g. geonames_ld4l_cache_validation.yml)
+**Location of File:**  [lib/generators/qa_server/templates/config/authorities/linked_data/scenarios](https://github.com/LD4P/qa_server/tree/master/lib/generators/qa_server/templates/config/authorities/linked_data/scenarios)
+
+**Filename:** authority + service + 'validation.yml'  (e.g. [geonames_ld4l_cache_validation.yml](https://github.com/LD4P/qa_server/blob/master/lib/generators/qa_server/templates/config/authorities/linked_data/scenarios/geonames_ld4l_cache_validation.yml))
 
 Deciding the service value to use...
 
 * _ld4l_cache_ - For most authorities, the data will be cached in services.ld4l.org system.  Use this as the service to identify that the data is coming from services.ld4l.org cache.
 * _direct_ - If data will be accessed directly from the authority using the authority provided API, then use this as the service to identify that the data is coming directly from the external authority.
 
-### Skeleton Content:
+### Initial Content:
 
 |    | Field | Value Type | Example Value | Comments |
 | -- | ----- | ---------- | ------------- | -------- |
@@ -49,6 +51,8 @@ All files should initially be created with the following as the starting point f
 authority:
   service: ld4l_cache
 ```
+
+To see the `authority:` section in context, explore any of the scenario files in the [scenarios directory](https://github.com/LD4P/qa_server/tree/master/lib/generators/qa_server/templates/config/authorities/linked_data/scenarios).
 
 
 ## Connection Test
