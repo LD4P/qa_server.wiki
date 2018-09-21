@@ -46,8 +46,8 @@ The following is a list of authorities that we intend to support, but are not ye
 | Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
 | ----- | --------- | ------------------ | ------------- | -------- |
 | [13](https://github.com/LD4P/qa_server/issues/13) | [LCMPT](http://id.loc.gov/authorities/names.html) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
-| [14](https://github.com/LD4P/qa_server/issues/14) | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | name identifiers |
-| [15](https://github.com/LD4P/qa_server/issues/15) | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | |
+| [14](https://github.com/LD4P/qa_server/issues/14) | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | Pending issues with downloads |
+| [15](https://github.com/LD4P/qa_server/issues/15) | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | Pending further definition of requirements |
 
 
 ### Under Consideration Authorities

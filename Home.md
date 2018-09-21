@@ -2,7 +2,7 @@
 
 ### Planning
 
-* [Authority Support Plan](Authority-Support_Plan)
+* [Authority Support Plan](Authority-Support-Plan)
 
 
 ### Resources
