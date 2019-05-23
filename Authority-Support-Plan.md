@@ -76,7 +76,9 @@ You can propose an authority by [creating a new Issue](https://github.com/LD4P/q
 
 ### Other Authorities
 
-The following authorities are expected to be used by Sinopia but have are accessed by a means other than the QaServer architecture.  There are *NO* plans at this time to convert any of these authorities into a format accessible by QaServer.
+The following authorities are expected to be used by Sinopia for lookups, but are accessed by a means other than the QaServer architecture.  There are *NO* plans at this time to convert any of these authorities into a format accessible by QaServer.
+
+For a full list of lookups available in Sinopia, whether through the QaServer architecture or by other means, see this [list of lookup configurations used by Sinopia](https://github.com/LD4P/sinopia_editor/blob/master/static/spoofedFilesFromServer/fromSinopiaServer/lookupConfig.json), or check the [Profile Editor](https://profile-editor.sinopia.io/) Property Template setup, where you'll see a list of all available lookups in the URI dropdown under Values.
 
 | Authority | Comments | Available in Sinopia? (as of May 2019) |
 | :-------- | -------- | ---------- | 
