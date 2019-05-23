@@ -115,5 +115,3 @@ For a full list of lookups available in Sinopia, whether through the QaServer ar
 | [sound content](http://id.loc.gov/vocabulary/msoundcontent) | | yes |
 | [special playback characteristics](http://id.loc.gov/vocabulary/mplayback) | | yes |
 | [type of recording](http://id.loc.gov/vocabulary/mrectype) | | yes |
-
-Most, if not all, of these are already supported in BFE using LOC suggest api.
