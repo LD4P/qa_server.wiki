@@ -39,39 +39,11 @@ The following is a list of authorities required by LD4P that are currently funct
 There are additional active authorities supported by QaServer.  They are not listed here because they have not been identified as required for the LD4P grant.  You can get the full list of authorities, supported sub-authorities, and the URL for accessing them at (https://lookup.ld4l.org/authority_list).  You can also [check the status](https://lookup.ld4l.org/check_status) of a specific authority to determine if your inability to get data is because your query doesn't have any results or the authority is down.
 
 
-### Under Development Authorities
+### Proposed and Under Development Authorities
 
-The following is a list of authorities that we intend to support, but are not yet active.
-
-| Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
-| ----- | --------- | ------------------ | ------------- | -------- |
-| [13](https://github.com/LD4P/qa_server/issues/13) | [LCMPT](http://id.loc.gov/authorities/names.html) | locmpt_ld4l_cache | ![Entity Selection](images/EntitySelection.png) | Performance Mediums |
-| [14](https://github.com/LD4P/qa_server/issues/14) | [ISNI](http://www.isni.org/) | isni_ld4l_cache or isni_direct | ![Entity Selection](images/EntitySelection.png) | Pending issues with downloads. See issue for more information. |
-| [15](https://github.com/LD4P/qa_server/issues/15) | [Wikidata](https://www.wikidata.org/) | wikidata_direct | ![Entity Selection](images/EntitySelection.png) | Pending further definition of requirements |
-
-
-### Under Consideration Authorities
-
-The following list of authorities are under consideration for using through the QaServer architecture.  Contact the Sinopia team for status on these authorities.
-
-| Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
-| ----- | --------- | ------------------ | ------------- | -------- |
-| [16](https://github.com/LD4P/qa_server/issues/16) | [Share-VDE](http://www.share-vde.org/)  | share_vde_ld4l_cache  | ![Copy To Record](images/CopyToRecord.png) | |
-| [18](https://github.com/LD4P/qa_server/issues/18) | Sinopia Data | TBD  | ![Copy To Record](images/CopyToRecord.png) | Should Sinopia Data be cached with search through QA that allows a new record to be based on an existing Sinopia record? |
-| [17](https://github.com/LD4P/qa_server/issues/17) | [Discogs](https://www.discogs.com/)  | TBD  | ![Copy To Record](images/CopyToRecord.png) | Under exploration by Cornell. |
-
-
-### Proposed Authorities
-
-The following list includes authorities that have be requested, but no action has been taken yet.
-
-| Issue | Authority | Proposed Configuration Name | Primary Usage | Comments |
-| ----- | --------- | ------------------ | ------------- | -------- |
-
-None at this time.  
+To see the authorities requested, but are not yet active please see: https://github.com/LD4P/qa_server/projects/1.
 
 You can propose an authority by [creating a new Issue](https://github.com/LD4P/qa_server/issues/new/choose) for LD4P/qa_server.  (Choose `Get started` beside 'Request a New Dataset for QA:')
-
 
 
 ### Other Authorities
