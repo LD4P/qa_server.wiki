@@ -53,7 +53,6 @@ The following authorities are expected to be used by Sinopia for lookups, but ar
 
 | Authority | Comments | Available in Sinopia? (as of May 2019) |
 | :-------- | -------- | ---------- | 
-| [RDA Registry](http://www.rdaregistry.info/) | | no |
 | [MARC relator terms](http://id.loc.gov/vocabulary/relators) | | yes |
 | [carrier](http://id.loc.gov/vocabulary/carriers) | | yes |
 | [class schedule used](http://id.loc.gov/vocabulary/classSchemes) | | yes |
