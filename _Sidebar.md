@@ -8,3 +8,5 @@
 ### Resources
 
 * [Writing Tests for an Authority](Writing-Tests-for-an-Authority)
+
+### [Take me back to the Sinopia help site](https://github.com/LD4P/sinopia/wiki)
