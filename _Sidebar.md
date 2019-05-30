@@ -2,7 +2,7 @@
 
 ### Planning
 
-* [Authority Support Plan](Authority-Lookup-Support-Plan-for-Sinopia)
+* [Authority Lookup Support Plan for Sinopia](Authority-Lookup-Support-Plan-for-Sinopia)
 
 
 ### Resources
