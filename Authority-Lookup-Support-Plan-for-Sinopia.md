@@ -27,4 +27,4 @@ If you want to do some troubleshooting yourself before reporting an issue, here 
 QA supports lookups to additional authorities that aren't available in Sinopia. A full list of authorities, supported sub-authorities, and the URL for accessing them is at (https://lookup.ld4l.org/authority_list). 
 
 ## Additional use of QA in Sinopia
-Plans for Sinopia include the ability to lookup an entity via QA, and then easily copy associated statements into a "form" in Sinopia to populate many of the fields. This feature is not yet available.
+Plans for Sinopia include the ability to lookup an entity via QA, and then easily copy associated statements into a "form" in Sinopia to populate many of the fields. This feature is not yet available. One use case for this feature is the use of the Discogs authority to populate forms in Sinopia.
