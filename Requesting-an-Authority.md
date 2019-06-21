@@ -1,6 +1,6 @@
-## Request and Implementation Process
+## Process for requesting a new authority in the context of the implementation process
 
-Creating a connection to a vocabulary is a multi-step process.
+Creating a connection to a vocabulary is a multi-step process with some steps performed by the requesting metadata specialists and some performed by the technical team.  This describes the process and basic order of who does what when.
 
 ### By metadata team...
 
