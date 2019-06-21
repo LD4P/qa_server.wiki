@@ -1,56 +1,48 @@
-## Implementation Process
-
-Creating a connection to a vocabulary is a multi-step process.
-
-By metadata team...
-1) open an issue in github and add the following information
-2) identify a primary coordinator to shepherd the authority through the creation and maintenance process (if there are disagreements, this person will serve as the arbiter making the final judgement on how best to support the authority)
-3) identify URL to downloadable RDF
-4) (optionally, if available) identify URL to documentation on API for working with linked data with a direct connection to the authority
-
-_NOTE: For most authorities, caching is preferred over direct access to allow for refinement of indexing and extended context provided to users.  But it is good to know if an authority has the option for direct connection._
-
-By technical team... 
-1) If possible, make a direct connection to the authority (available for only a few authorities)
-2) If not possible to direct connect or to allow more control, download authority RDF and cache triples in the LD4P authority caching system
-3) Configure basic access to the authority through QA lookup system
-
-By authority owner...  (Steven Folsom can help you with how to do this documentation)
-1) create/refine the tab for the authority in [Indexing of External Data for Look-ups](https://docs.google.com/spreadsheets/d/1rPvEoP9iYNkxJ0eWC8gXe3ci7e6mhW0da59xkGhadi0/edit#gid=1627953125) (spreadsheet)
-    * (Col A) define entities for sub-setting the search results (e.g. person, organization, etc.)
-    * (Col B) define [ldpath](https://marmotta.apache.org/ldpath/language.html) to important data for indexing or display
-    * (Col C) indicate which data should be in the index (influences search results); see also Col F
-    * (Col D) indicate which data should be included in the extended context displayed to users through the UI to aid in the accurate selection of an entity
-    * (Col F) provide additional notes on indexing process that will be used to refine search results
-
-By technical team...
-1) refine the indexing process in the data cache layer based on Col C and Col F
-2) refine the data returned from the data cache layer based on the extended context identified in Col D
-3) refine the QA normalization layer to return data based on the extended context identified in Col D
-
-By metadata team...
-1) write [validation tests](Writing-Tests-for-an-Authority) to evaluate the accuracy of the indexing
-
 ## Authority Implementation Status
 
-| Authority | Direct Connection (uncommon) | Data Cached (most common) | Connection to Cache | Extended Context | Indexing | Comments | Coordinator |
-| --------- | ---------------------------- | ------------------------- | ------------------- | ---------------- | -------- | -------- | ----------- |
-| LOCNAMES_RWO_LD4L_CACHE |  |  |  |  |  |  |  |
-| LOCNAMES_LD4L_CACHE |  |  |  |  |  |  |  |
-| LOCSUBJECTS_LD4L_CACHE |  |  |  |  |  |  |  |
-| LOCGENRES_LD4L_CACHE |  |  |  |  |  |  |  |
-| LOCDEMOGRAPHICS_LD4L_CACHE |  |  |  |  |  |  |  |
-| LOCPERFORMANCE_LD4L_CACHE |  |  |  |  |  |  |  |
-| MESH_NLM_LD4L_CACHE |  |  |  |  |  |  |  |
-| GEONAMES_LD4L_CACHE |  |  |  |  |  |  |  |
-| OCLCFAST_LD4L_CACHE |  |  |  |  |  |  |  |
-| GETTY_AAT_LD4L_CACHE |  |  |  |  |  |  |  |
-| GETTY_TGN_LD4L_CACHE |  |  |  |  |  |  |  |
-| GETTY_ULAN_LD4L_CACHE |  |  |  |  |  |  |  |
-| DBPEDIA_LD4L_CACHE |  |  |  |  |  |  |  |
-| SHAREVDE_CKB_LD4L_CACHE |  |  |  |  |  |  |  |
-| SHAREVDE_insititions_LD4L_CACHE |  |  |  |  |  |  |  |
-| ISNI |  |  |  |  |  |  |  |
-| WIKIDATA |  |  |  |  |  |  |  |
-| NALT_LD4L_CACHE |  |  |  |  |  |  |  |
-| AGROVOC_LD4L_CACHE |  |  |  |  |  |  |  |
+Status Areas Legend:
+
+| Abbreviation | Implementation Step  | 
+| ------------ | -------------------- | 
+| DC   | Direct Connection (uncommon) | 
+| DL   | Data Downloaded into Cache (most common) | 
+| CC   | Connection to Cache | 
+| SA   | Subauthorities or subsetting by entities |
+| EC   | Extended Context | 
+| IX   | Indexing |
+| IS   | Available for use in Sinopia |
+
+Status Legend:
+
+| Status Symbol | Meaning |
+| ------------- | ------- |
+| ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | Complete |
+| ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) | In Progress or Working on Updating to Full Support |
+| ![basic_only](https://user-images.githubusercontent.com/6855473/29390976-e7d5999e-82c1-11e7-8008-767b53005a8b.png) | Basic Only or Experimental | 
+| ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | Not Started |
+| ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | Not Supported |
+| ![question](https://user-images.githubusercontent.com/6855473/59938815-0d09f280-9424-11e9-9225-679c0249d97b.png) | Question |
+
+Authority Statuses:
+
+| Authority | Coordinator | DC | DL | CC | SA | EC | IX | IS | Comments |
+| --------- | ----------- | -- | -- | -- | -- | -- | -- | -- | -------- |
+| LOCNAMES_RWO_LD4L_CACHE |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) |  |  |  |  |
+| LOCNAMES_LD4L_CACHE     |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) |  |  |  |  |
+| LOCSUBJECTS_LD4L_CACHE  |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) |  |  |  |  |
+| LOCGENRES_LD4L_CACHE    |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) |  |  |  |  |
+| LOCDEMOGRAPHICS_LD4L_CACHE |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) |  |  |  |  |
+| LOCPERFORMANCE_LD4L_CACHE |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![in_progress](https://user-images.githubusercontent.com/6855473/29768723-68529c56-8bb5-11e7-9ae1-5f39cb3357dd.png) |  |  |  |  |
+| MESH_NLM_LD4L_CACHE     |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| GEONAMES_LD4L_CACHE     |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| OCLCFAST_LD4L_CACHE     |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| GETTY_AAT_LD4L_CACHE    |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| GETTY_TGN_LD4L_CACHE    |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| GETTY_ULAN_LD4L_CACHE   |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| DBPEDIA_LD4L_CACHE      |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| SHAREVDE_CKB_LD4L_CACHE |  |  |  |  |  |  |  |  |  |
+| SHAREVDE_insititions_LD4L_CACHE |  |  |  |  |  |  |  |  |  |
+| ISNI                    |  | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | ![not_started](https://user-images.githubusercontent.com/6855473/29390980-ed0c9476-82c1-11e7-9ee1-2592cecaf10b.png) | In discussions with ISNI.  RDF not supported yet. |
+| WIKIDATA                |  | ![basic_only](https://user-images.githubusercontent.com/6855473/29390976-e7d5999e-82c1-11e7-8008-767b53005a8b.png) |  |  |  |  |  |  | Exploring using Wikidata API |
+| NALT_LD4L_CACHE         |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
+| AGROVOC_LD4L_CACHE      |  | ![not_supported](https://user-images.githubusercontent.com/6855473/59938763-eb107000-9423-11e9-93ab-4e935df29d42.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) | ![complete](https://user-images.githubusercontent.com/6855473/29390973-e5135e12-82c1-11e7-81d8-5b101a2be6ca.png) |  |  |  |  |  |
