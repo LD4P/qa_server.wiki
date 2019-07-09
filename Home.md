@@ -8,3 +8,4 @@
 ### Resources
 
 * [Writing Tests for an Authority](Writing-Tests-for-an-Authority)
+* [Requesting an Authority](Requesting-an-Authority)
