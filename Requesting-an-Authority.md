@@ -19,6 +19,7 @@ _NOTE: For most authorities, caching is preferred over direct access to allow fo
 
 ### By primary coordinator...  (Steven Folsom can help you with how to do this documentation)
 
+* work with others to develop consensus on the information described below for the authority tab in the spreadsheet
 * create/refine the tab for the authority in [Indexing of External Data for Look-ups](https://docs.google.com/spreadsheets/d/1rPvEoP9iYNkxJ0eWC8gXe3ci7e6mhW0da59xkGhadi0/edit#gid=1627953125) (spreadsheet)
     * (Col A) define entities for sub-setting the search results (e.g. person, organization, etc.)
     * (Col B) define [ldpath](https://marmotta.apache.org/ldpath/language.html) to important data for indexing or display
