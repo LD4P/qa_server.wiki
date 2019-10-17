@@ -4,7 +4,7 @@ In Sinopia, a template can be configured to allow a cataloger to search a vocabu
 Sinopia makes these lookups possible either by using the Questioning Authority service, or by directly interacting with a vocabulary source. 
 
 ### Which lookups are available in Sinopia?
-For a full list of lookups available in Sinopia, whether through the Questioning Authority service or by other means, see this [list of lookup configurations used by Sinopia](https://github.com/LD4P/sinopia_profile_editor/blob/master/sample_data_from_verso/data/config/lookupConfig.json), or check the [Profile Editor](https://profile-editor.sinopia.io/) Property Template setup, where you'll see a list of all available lookups in the URI dropdown under Values.
+For a full list of lookups available in Sinopia, whether through the Questioning Authority service or by other means, see this [list of lookup configurations used by Sinopia](https://github.com/LD4P/sinopia_editor/blob/master/static/authorityConfig.json), or check the [Profile Editor](https://profile-editor.sinopia.io/) Property Template setup, where you'll see a list of all available lookups in the URI dropdown under Values.
 
 ## Requesting a new lookup and reporting and troubleshooting existing lookups
 _In the instructions that follow, you are directed to make issues and report requests in the QA github repository, even though some Sinopia lookups are provided by means other than QA.  This is okay--your requests and problem reports will be addressed by the appropriate QA or Sinopia party._
