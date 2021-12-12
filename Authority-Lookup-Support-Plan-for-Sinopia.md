@@ -1,5 +1,5 @@
 ## About authority lookups in Sinopia
-In Sinopia, a template can be configured to allow a cataloger to search a vocabulary of authoritative terms, and select a term from that vocabulary to fill in a field (or to be the object of an RDF statement).
+In Sinopia, a template can be configured to allow a cataloger to search a vocabulary of authoritative terms, and select a term from that vocabulary to fill in a field (or to be the object of an RDF statement). (This is done by creating a field of type "lookup".)
 
 Sinopia makes these lookups possible either by using the Questioning Authority service, or by directly interacting with a vocabulary source. 
 
